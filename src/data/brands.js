@@ -40,6 +40,8 @@ export const brands = {
 export const projectLogos = {
   "clearance-radar": "clearance-radar-transparent.webp",
   "heat-padel": "heat-padel.webp",
+  "naruto-2d-arena": "naruto-2d-arena.svg",
+  "domino-cubano": "domino-cubano.svg",
   sockets: "native-sockets-transparent.webp",
   aserebank: "aserebank.webp",
   dbet: brands.WINBET420.file,

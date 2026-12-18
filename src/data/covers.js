@@ -22,14 +22,18 @@ function screenshot(name, width, height, es, en) {
 }
 
 const projectScreenshots = {
-  winbet420: screenshot("winbet420", 996, 780, "Página de inicio", "Homepage"),
-  "ool-wellness": screenshot("ool-wellness", 997, 754, "Sitio del retiro", "Retreat website"),
-  "clearance-radar": screenshot("clearance-radar", 987, 804, "Buscador de ofertas", "Deal finder"),
   "heat-padel": screenshot("heat-padel", 985, 804, "Propuesta web del club", "Club website proposal"),
+  "ool-wellness": screenshot("ool-wellness", 997, 754, "Sitio del retiro", "Retreat website"),
+  winbet420: screenshot("winbet420", 996, 780, "Página de inicio", "Homepage"),
+  "naruto-2d-arena": screenshot("naruto-2d-arena", 1024, 640, "Selección de shinobi", "Shinobi selection"),
+  "domino-cubano": screenshot("domino-cubano", 1024, 625, "Lobby de salas abiertas", "Open rooms lobby"),
+  "clearance-radar": screenshot("clearance-radar", 987, 804, "Buscador de ofertas", "Deal finder"),
   aserebank: screenshot("aserebank", 920, 803, "Página de inicio", "Homepage"),
   "nasim-group": screenshot("nasim-group", 943, 805, "Acceso de afiliados", "Affiliate sign-in"),
   "technova-ai": screenshot("technova-ai", 919, 780, "Sección de servicios", "Services section"),
   "winbet420-offers": screenshot("winbet420-offers", 767, 903, "Catálogo de promociones", "Promotions catalogue"),
+  "naruto-2d-arena-battle": screenshot("naruto-2d-arena-battle", 1024, 430, "Combate en los Exámenes Chunin", "Chunin Exams battle"),
+  "domino-cubano-table": screenshot("domino-cubano-table", 1024, 583, "Mesa de juego", "Game table"),
 };
 
 const nativeSocketsCover = {

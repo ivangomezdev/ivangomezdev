@@ -213,6 +213,56 @@ export const projects = [
     },
   ),
   entry(
+    "naruto-2d-arena",
+    "Naruto 2D Arena",
+    "fullstack",
+    ["JavaScript", "WebSockets", "Cloudflare Workers", "Canvas"],
+    "Juego web gratuito de combates shinobi 2D pixel art en tiempo real, sin descargas. Reúne 26 personajes jugables, 130 jutsus, modos despertar y 6 arenas, con partidas contra bots y salas multijugador online 1v1, 3P, 4P y 2v2.",
+    "A free browser-based 2D pixel art shinobi fighting game played in real time with no downloads. It features 26 playable characters, 130 jutsus, awakening modes, and 6 arenas, with bot matches and online multiplayer rooms for 1v1, 3P, 4P, and 2v2.",
+    {
+      repo: null,
+      website: "https://ninjanaruto2d.online/",
+      screenshots: ["naruto-2d-arena", "naruto-2d-arena-battle"],
+      detail: {
+        es: [
+          "Motor 2D en Canvas con combates en tiempo real, invocaciones, choque de kunais y progresión de personajes.",
+          "Salas online con código y directorio en vivo sobre WebSockets y Cloudflare Durable Objects.",
+          "Sistema de cuentas, progreso y canje de códigos respaldado por Cloudflare KV, con interfaz bilingüe.",
+        ],
+        en: [
+          "2D Canvas engine with real-time combat, summons, kunai clashes, and character progression.",
+          "Code-based online rooms and a live lobby directory built on WebSockets and Cloudflare Durable Objects.",
+          "Account system, progression, and code redemption backed by Cloudflare KV, with a bilingual interface.",
+        ],
+      },
+    },
+  ),
+  entry(
+    "domino-cubano",
+    "Dominó Cubano",
+    "fullstack",
+    ["Next.js", "PostgreSQL", "Web3", "Node.js"],
+    "Plataforma online de dominó doble nueve con salas para 2 a 4 jugadores, en modalidad individual o por parejas, a una mano o a 100 tantos. Permite practicar gratis contra bots o participar en mesas abiertas con entrada y liquidación de pozo en USDT.",
+    "An online double-nine domino platform with rooms for 2 to 4 players, supporting solo and pairs play for a single hand or to 100 points. Players can practise for free against bots or join open tables with entry fees and USDT pot settlement.",
+    {
+      repo: null,
+      website: "https://domino-cubano.vercel.app/",
+      screenshots: ["domino-cubano", "domino-cubano-table"],
+      detail: {
+        es: [
+          "Motor compartido cliente-servidor para validar jugadas legales, sincronizar salas y evitar conflictos de estado.",
+          "Autenticación con sesiones seguras, salas gratuitas para invitados y práctica privada con bots.",
+          "Billeteras de depósito USDT, liquidación automática del pozo y panel de administración para retiros y tesorería.",
+        ],
+        en: [
+          "Shared client-server game logic to validate legal moves, sync rooms, and prevent conflicting state updates.",
+          "Secure session authentication, free guest rooms, and private practice matches against bots.",
+          "USDT deposit wallets, automated pot settlement, and an admin panel for withdrawals and treasury.",
+        ],
+      },
+    },
+  ),
+  entry(
     "technovaAi",
     "TechNova AI",
     "frontend",
