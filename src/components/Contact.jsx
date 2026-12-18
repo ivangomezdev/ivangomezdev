@@ -36,7 +36,7 @@ export default function Contact() {
         </div>
       </div>
       <div className="contact__portrait enter enter--fade">
-        <img src="/images/ivan.png" alt={profile.name} width="512" height="478" />
+        <img src="/images/ivan.webp" alt={profile.name} width="819" height="1024" />
       </div>
     </section>
   );
